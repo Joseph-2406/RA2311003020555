@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Exam Fee Payment", "type": "fee", "dueDate": "2026-05-03", "isRead": false },
+  { "id": 2, "title": "Placement Drive - Infosys", "type": "placement", "dueDate": "2026-05-10", "isRead": false },
+  { "id": 3, "title": "Semester Results Released", "type": "result", "isRead": false },
+  { "id": 4, "title": "Midterm Exam Schedule", "type": "exam", "dueDate": "2026-05-05", "isRead": false }
+]

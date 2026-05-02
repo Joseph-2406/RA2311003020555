@@ -1,0 +1,43 @@
+body {
+  font-family: "Segoe UI";
+  background: #eef1f5;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card.high { border-left: 6px solid #e74c3c; }
+.card.medium { border-left: 6px solid #f39c12; }
+.card.low { border-left: 6px solid #2ecc71; }
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 4px 8px;
+  background: #ddd;
+  border-radius: 5px;
+}
